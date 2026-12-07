@@ -17,12 +17,23 @@ private:
     int numEdges_;        // how many friendships (each counted once)
 
 public:
-    // TODO 1: make the adjacency array. Every vertex starts with no neighbors.
+    // TODO 1: make the adjacency array. Every vertex starts with no neighbors.           --------------------DONE------------------------
     Graph(int capacity) : adj_(nullptr), capacity_(capacity), numVertices_(0), numEdges_(0) {
+         adj_ = new Node<int>*[capacity_]{}; //create array of size capacity, the {} sets all slots to nullptr
     }
 
-    // TODO 2: free every node, every int it holds, and the adjacency array.
+    // TODO 2: free every node, every int it holds, and the adjacency array.             --------------------DONE------------------------
     ~Graph() {
+        for (int i = 0; i < capacity_; i++) {
+            while (adj_[i] != nullptr) {           //after chain has been cleared and skips indexes with no chain
+                Node<int>* temp = adj_[i] -> next; //save next node
+                delete adj_[i] -> data;            //delete the int
+                delete adj_[i];                    //delete the node
+                adj_[i] = temp;                    //move to next node
+
+            }
+        }
+        delete[] adj_;
     }
 
     // Adds a vertex and returns its number. Returns -1 if the graph is full. GIVEN.
