@@ -47,10 +47,10 @@ public:
 
     // TODO 3: is there an edge between a and b?                        --------------------DONE------------------------
     bool hasEdge(int a, int b) const {
-        if (a < 0 || a >= numVertices_) return false;
+        if (a < 0 || a >= numVertices_) return false; //catch invalid index
 
         Node<int>* temp = adj_[a];
-        while (temp != nullptr) {
+        while (temp != nullptr) {  //iterate through the chain freeing the first one and reseting the front to the next one in line
             if (*(temp -> data) == b) {
                 return true;
             }
@@ -59,18 +59,43 @@ public:
         return false;
     }
 
-    // TODO 4: add an undirected edge between a and b.
+    // TODO 4: add an undirected edge between a and b.                                  --------------------DONE------------------------
     //   - Return false (and add nothing) if a or b is not a vertex,
     //     if a == b, or if the edge already exists.
     //   - Otherwise put b at the FRONT of a's chain, put a at the FRONT of b's chain,
-    //     count the edge once, and return true.
+    //     count the edge once, and return true.                                        --------------------DONE------------------------
     bool addEdge(int a, int b) {
-        return false;
+        if (a < 0 || a >= numVertices_) return false; //catch invalid index
+        if (b < 0 || b >= numVertices_) return false; //catch invalid index
+        if (a == b) return false;                     //catch same index (invalid edge)
+        if (hasEdge(a, b)) return false;              //catch existing edges
+
+        Node<int>* temp = adj_[b];
+        int* Aint = new int(a);
+        Node<int>* newANode = new Node<int>(Aint);
+        newANode -> next = temp;
+        adj_[b] = newANode;
+
+        temp = adj_[a];
+        int* Bint = new int(b);
+        Node<int>* newBNode = new Node<int>(Bint);
+        newBNode -> next = temp;
+        adj_[a] = newBNode;
+
+        numEdges_++;
+        return true;
     }
 
-    // TODO 5: how many neighbors does v have?
+    // TODO 5: how many neighbors does v have?                                 --------------------DONE------------------------
     int degree(int v) const {
-        return 0;
+        Node<int>* temp = adj_[v];
+        Node<int>* temp = adj_[v];
+        int neighbors = 0;
+        while (temp != nullptr) {
+            neighbors++;
+            temp = temp -> next;
+        }
+        return neighbors;
     }
 
     // The first node in v's chain. Walk it with ->next. GIVEN.
