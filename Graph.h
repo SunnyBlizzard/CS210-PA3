@@ -45,8 +45,17 @@ public:
         return numVertices_ - 1;
     }
 
-    // TODO 3: is there an edge between a and b?
+    // TODO 3: is there an edge between a and b?                        --------------------DONE------------------------
     bool hasEdge(int a, int b) const {
+        if (a < 0 || a >= numVertices_) return false;
+
+        Node<int>* temp = adj_[a];
+        while (temp != nullptr) {
+            if (*(temp -> data) == b) {
+                return true;
+            }
+            temp = temp -> next;
+        }
         return false;
     }
 
