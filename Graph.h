@@ -89,7 +89,6 @@ public:
     // TODO 5: how many neighbors does v have?                                 --------------------DONE------------------------
     int degree(int v) const {
         Node<int>* temp = adj_[v];
-        Node<int>* temp = adj_[v];
         int neighbors = 0;
         while (temp != nullptr) {
             neighbors++;

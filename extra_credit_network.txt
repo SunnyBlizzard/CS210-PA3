@@ -1,0 +1,47 @@
+PERSON Alex 3-time Olympic Skiing Gold Medalist
+PERSON Kai 3rd year Poli-Sci Major
+PERSON Mark Science Teacher
+PERSON Omar Mathematics Genius
+PERSON Priya Restaurant Owner and Entrepreneur
+PERSON Dani Motorcycle Mechanic
+PERSON Milo Head Chef at Priya's Restaurant
+PERSON Emilio Governor of California
+PERSON Adam Professional Dota2 Player
+PERSON Luz New York Times Best Selling Author
+PERSON Fatima Journalist with The New York Times
+PERSON Luis Professional MMA Fighter
+PERSON Nia Accountant for ebay
+PERSON Josh Systems Engineer at Boeing
+PERSON Gus Insurance Appraiser
+PERSON Test1 Test person
+PERSON Test2 Test person
+PERSON Test3 Test person
+PERSON Test4 Test person
+PERSON Test5 Test person
+PERSON Test6 Test person
+PERSON Test7 Test person
+PERSON Test8 Test person
+PERSON Test9 Test person
+PERSON Test10 Test person
+PERSON Test11 Test person
+PERSON Test12 Test person
+PERSON Test13 Test person
+PERSON Test14 Test person
+PERSON Test15 Test person
+
+FRIENDS Kai Mark
+FRIENDS Kai Omar
+FRIENDS Mark Priya
+FRIENDS Alex Mark
+FRIENDS Alex Omar
+FRIENDS Alex Gus
+FRIENDS Priya Milo
+FRIENDS Priya Dani
+FRIENDS Gus Omar
+FRIENDS Gus Dani
+FRIENDS Luis Nia
+FRIENDS Luis Josh
+FRIENDS Josh Nia
+FRIENDS Adam Luz
+FRIENDS Luz Fatima
+FRIENDS Adam Emilio
