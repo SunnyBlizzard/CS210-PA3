@@ -299,7 +299,7 @@ void Network::friendGroups() const {
     }
     std::cout << "Friend groups: " << groupNumber-1 << std::endl;
 
-    int* size = new int[groupNumber]{0};          //size of groups
+    int* size = new int[groupNumber]{0};                              //size of groups
     for (int v = 0; v < graph_.numVertices(); v++) {                //set sizes
         size[group[v]]++;
     }
@@ -345,8 +345,5 @@ void Network::printStats() const {
 
 // EXTRA CREDIT. Replace the line below. See the assignment PDF, Section 9.
 void Network::hashReport() const {
-    std::cout << "Buckets: " << index_.bucket_count() << std::endl;
-    std::cout << "Load factor: " << index_.load_factor() << std::endl;
-    std::cout << "Alex is in bucket " << index_.bucket("Alex") << std::endl;
-    std::cout << "That bucket holds " << index_.bucket_size(index_.bucket("Ava")) << std::endl;
+    std::cout << "Extra credit not done." << std::endl;
 }
